@@ -1,0 +1,133 @@
+EXPERIMENT: STACK AND QUEUE USING ARRAY
+
+1. STACK USING ARRAY  
+Problem Statement
+Write a C program to implement Stack using an Array and perform the following operations:
+Push – Insert an element into the stack.
+Pop – Delete an element from the stack.
+Display – Display all elements in the stack.
+The program should also check Stack Overflow and Stack Underflow conditions.
+
+Algorithm
+Start the program.
+Declare an array stack[MAX] and initialize top = -1.
+Display the menu: Push, Pop, Display and Exit.
+Read the user's choice.
+If the choice is Push:
+Check whether top == MAX-1.
+If true, display Stack Overflow.
+Otherwise, read an element and insert it using stack[++top].
+If the choice is Pop:
+Check whether top == -1.
+If true, display Stack Underflow.
+Otherwise, delete the top element using stack[top--].
+If the choice is Display:
+Check whether the stack is empty.
+Otherwise, display elements from top to bottom.
+If the choice is Exit, terminate the program.
+Repeat the operations until the user exits.
+Stop.
+  
+Sample Input
+1
+10
+1
+20
+1
+30
+3
+2
+3
+4
+
+Sample Output
+10 pushed into stack
+20 pushed into stack
+30 pushed into stack
+Stack elements are:
+30
+20
+10
+Deleted element: 30
+Stack elements are:
+20
+10
+
+Time Complexity
+Push: O(1)
+Pop: O(1)
+Display: O(n)
+Space Complexity
+O(n) – An array of size MAX is used to store stack elements.
+
+2. QUEUE USING ARRAY
+  
+Problem Statement
+Write a C program to implement Queue using an Array and perform the following operations:
+Enqueue – Insert an element into the queue.
+Dequeue – Delete an element from the queue.
+Display – Display all elements in the queue.
+The program should also check Queue Overflow and Queue Underflow conditions.
+
+Algorithm
+Start the program.
+Declare an array queue[MAX] and initialize front = -1 and rear = -1.
+Display the menu: Enqueue, Dequeue, Display and Exit.
+Read the user's choice.
+If the choice is Enqueue:
+Check whether rear == MAX-1.
+If true, display Queue Overflow.
+Otherwise, read an element.
+If front == -1, set front = 0.
+Insert the element using queue[++rear].
+If the choice is Dequeue:
+Check whether front == -1 or front > rear.
+If true, display Queue Underflow.
+Otherwise, delete the element using queue[front] and increment front.
+If front > rear, reset both front and rear to -1.
+If the choice is Display:
+Check whether the queue is empty.
+Otherwise, display elements from front to rear.
+If the choice is Exit, terminate the program.
+Repeat the operations until the user exits.
+Stop.
+  
+Sample Input
+1
+10
+1
+20
+1
+30
+3
+2
+3
+4
+
+Sample Output
+10 inserted into queue
+20 inserted into queue
+30 inserted into queue
+Queue elements are:
+10 20 30
+Deleted element: 10
+Queue elements are:
+20 30
+
+Time Complexity
+Enqueue: O(1)
+Dequeue: O(1)
+Display: O(n)
+Space Complexity
+O(n) – An array of size MAX is used to store queue elements.
+
+3. DIFFERENCE BETWEEN STACK AND QUEUE
+Stack	Queue
+Follows LIFO	Follows FIFO
+Last In, First Out	First In, First Out
+Insertion operation is Push	Insertion operation is Enqueue
+Deletion operation is Pop	Deletion operation is Dequeue
+Uses TOP pointer	Uses FRONT and REAR pointers
+Example: Stack of plates	Example: Waiting line
+CONCLUSION
+Thus, the Stack and Queue operations were successfully implemented using arrays in C. The insertion, deletion and display operations were performed successfully, and Overflow and Underflow conditions were checked.
